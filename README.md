@@ -56,22 +56,28 @@ The platform provides separate donor and receiver workflows, location-based food
  📸 Application Screenshots
 
 1. Landing Page
-![MealMitra Landing Page](docs/screenshots/landing-page.png)
+<img width="1307" height="590" alt="image" src="https://github.com/user-attachments/assets/70604fdb-e36d-4d7d-a515-078f18f33cf5" />
+
 
  2. Donor Dashboard
-![Donor Dashboard](docs/screenshots/donor-dashboard.png)
+<img width="1281" height="585" alt="image" src="https://github.com/user-attachments/assets/6c6aab18-735a-4a2f-aed6-07fbfb9c56ed" />
+
 
  3. Post Food with GPS Location
-![Post Food](docs/screenshots/post-food-gps.png)
+<img width="402" height="520" alt="image" src="https://github.com/user-attachments/assets/98584784-eec2-4b0e-b28b-11f6e3099ba9" />
+
 
  4. Receiver Food Discovery
-![Receiver Food Discovery](docs/screenshots/receiver-food-discovery.png)
+<img width="1287" height="580" alt="image" src="https://github.com/user-attachments/assets/2ffca68e-b0c5-4e88-a758-9957d78af202" />
+
 
  5. Food Request Management
-![Receiver Requests](docs/screenshots/receiver-requests.png)
+<img width="416" height="587" alt="image" src="https://github.com/user-attachments/assets/91de72ff-ea18-48c0-9a88-19dfda82e9ee" />
+
 
  6. Donor Request Management
-![Donor Requests](docs/screenshots/donor-requests.png)
+<img width="1329" height="639" alt="image" src="https://github.com/user-attachments/assets/387e7dae-340a-409c-8ab2-ab0624796b3b" />
+
 
  💻 Local Setup
 
